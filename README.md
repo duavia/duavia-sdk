@@ -1,6 +1,8 @@
-# Duavia SDKs
+# Duavia OpenAPI client generator for Python, JavaScript, PHP, Java and C#
 
-Download an authenticated partner contract from `GET /api/openapi.json` or generate a client directly from the partner portal. Each SDK only contains operations exposed to that connection when the contract was issued. Permissions are checked on every API request.
+Generate an API client from the OpenAPI contract for a Duavia partner connection. Each SDK includes only the operations available to that connection when Duavia issued the contract. Duavia checks permissions on every API request.
+
+Download the contract with an authenticated request to `GET /api/openapi.json` or generate a client directly from the partner portal.
 
 ```powershell
 python -m duavia_sdk openapi.json python --out clients
