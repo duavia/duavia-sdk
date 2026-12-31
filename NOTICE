@@ -1,0 +1,10 @@
+Duavia
+Copyright Duavia contributors
+https://github.com/duavia/duavia-php
+
+This distribution uses the React and TypeScript toolchain for the local administration interface and Lucide icons.
+The internal service uses Python, PyMySQL, python-mysql-replication, cryptography, HTTP Message Signatures, boto3 and urllib3. The Go and C binlog readers use go-mysql, MariaDB Connector/C, json-c, zlib and Zstandard.
+The container includes Nginx and PHP-FPM with the MySQL PDO driver and phpseclib.
+Document validation uses jsonschema, referencing, simplejson, lxml and SaxonC-HE. Builds include HL7 FHIR R4, ISO 20022, GS1 EPCIS, 1EdTech OneRoster and OASIS UBL validation resources, plus CEN and OpenPeppol rules compiled with SchXslt2. Source references are in contracts/README.md and deploy/standards*.py.
+
+Third-party components retain their respective copyrights and licenses. The distribution workflow produces platform-specific SPDX inventories and licenses.csv. Preserve applicable third-party license texts, notices and source obligations when redistributing the package.
